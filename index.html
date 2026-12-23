@@ -22,6 +22,7 @@ a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 h1,h2,p{margin:0}
 .photo{position:relative;height:min(105vw,54vh);min-height:330px;background:url(yousef.webp) 50% 100%/auto 94% no-repeat;-webkit-mask-image:linear-gradient(#000 66%,transparent 97%);mask-image:linear-gradient(#000 66%,transparent 97%)}
 main{position:relative;padding:0 20px 44px;max-width:620px;margin:-64px auto 0}
+h1{text-align:center}
 h1{font-size:clamp(38px,11vw,52px);line-height:1.15;font-weight:900;text-shadow:0 3px 14px rgba(3,10,37,.45)}
 .bio{color:var(--mut);margin:8px 0 24px}
 .bio b{color:#fff;font-weight:700}
@@ -43,11 +44,6 @@ nav .give:hover{background:#e3edfb}
 h2{font-size:26px;font-weight:900;color:var(--gold);margin:36px 0 14px}
 footer{display:flex;align-items:center;gap:10px;margin-top:40px;color:var(--mut);font-size:15px}
 footer img{width:38px}
-@media(min-width:900px){
- body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
- .photo{position:sticky;top:0;height:100vh;background-size:auto 88%;-webkit-mask-image:none;mask-image:none}
- main{margin:0 auto;align-self:center;width:100%;padding:56px 40px}
-}
 @media(prefers-reduced-motion:reduce){nav a{transition:none}nav a:hover{transform:none}}
 </style>
 </head>
